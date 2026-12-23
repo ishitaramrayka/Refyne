@@ -1,0 +1,1001 @@
+age,salary,spending_score,years_employed,city,membership
+22,126996,88,19,New York,Basic
+54,118404,7,16,Chicago,Basic
+48,96998,40,23,New York,Premium
+38,136368,46,24,Boston,Standard
+38,45392,80,17,Chicago,Standard
+58,140526,13,9,Chicago,Standard
+22,132027,44,14,New York,Premium
+50,90435,16,10,Boston,Standard
+27,118007,79,15,New York,Standard
+22,92433,64,20,New York,Basic
+42,62251,50,9,Boston,Standard
+63,125984,40,12,Chicago,Basic
+52,59510,16,1,Chicago,Premium
+53,67734,93,18,Boston,Standard
+51,92314,65,12,New York,Premium
+54,130485,32,11,New York,Standard
+42,76071,42,13,New York,Basic
+24,89296,73,5,New York,Premium
+57,34999,72,14,New York,Standard
+39,43902,47,18,Chicago,Premium
+41,36713,31,8,New York,Standard
+35,38647,66,3,New York,Premium
+26,134222,66,9,Boston,Standard
+61,131039,60,4,New York,Premium
+54,128626,8,9,Boston,Standard
+48,36668,48,15,New York,Basic
+36,39317,62,2,New York,Basic
+56,63673,96,18,Boston,Basic
+43,97835,53,5,Chicago,Standard
+38,70095,35,22,Boston,Basic
+39,88507,56,18,Boston,Basic
+28,50759,18,6,Boston,Standard
+22,117693,10,14,New York,Premium
+44,67667,68,2,New York,Basic
+59,37984,99,2,Boston,Basic
+20,119123,85,23,New York,Basic
+58,138334,59,20,Chicago,Standard
+56,31761,5,3,Boston,Premium
+31,82400,99,7,New York,Standard
+47,129260,45,4,Boston,Basic
+25,114739,29,9,New York,Premium
+53,132785,90,7,Boston,Basic
+50,79825,75,8,Chicago,Premium
+34,74671,75,13,New York,Premium
+21,115101,28,4,Boston,Standard
+63,48433,100,22,New York,Premium
+38,58730,46,18,Boston,Standard
+59,102100,54,19,New York,Premium
+49,110214,76,4,Boston,Basic
+54,44360,66,17,Boston,Standard
+53,90997,18,20,New York,Premium
+27,73790,31,4,Boston,Basic
+35,90209,37,18,Chicago,Standard
+39,145011,95,8,Chicago,Standard
+41,39193,72,19,New York,Basic
+20,149455,37,11,Boston,Standard
+43,83949,74,20,Chicago,Standard
+25,122652,74,3,Boston,Standard
+52,80936,40,9,New York,Basic
+50,67315,41,6,Boston,Premium
+61,122471,90,6,New York,Premium
+53,112519,57,7,New York,Premium
+35,47286,15,9,Boston,Premium
+63,114648,72,3,Boston,Premium
+37,120369,59,17,Chicago,Premium
+33,76541,51,13,Boston,Standard
+60,141077,73,20,Chicago,Premium
+35,106906,91,17,Boston,Basic
+21,70035,34,3,Chicago,Basic
+40,31287,42,1,New York,Standard
+55,110995,19,10,New York,Standard
+26,55086,65,12,Chicago,Premium
+39,120783,41,6,Chicago,Basic
+24,93010,35,19,Chicago,Standard
+50,86007,70,14,New York,Basic
+40,49650,41,18,New York,Premium
+33,115380,47,2,Chicago,Basic
+28,49908,45,20,Boston,Basic
+44,80130,26,5,New York,Standard
+49,130356,13,11,Chicago,Premium
+62,140443,83,10,Chicago,Basic
+38,148695,10,20,New York,Premium
+25,144961,33,6,Chicago,Basic
+57,96716,67,6,Chicago,Premium
+47,54057,14,8,Boston,Premium
+50,130688,66,9,Boston,Premium
+22,126195,74,4,New York,Standard
+32,148838,67,4,Chicago,Basic
+54,108113,31,5,Chicago,Basic
+57,46991,2,11,Chicago,Premium
+38,90348,89,8,Chicago,Standard
+55,83789,33,9,New York,Premium
+57,131153,81,17,Boston,Basic
+36,77108,20,6,Boston,Standard
+60,69431,17,22,Chicago,Premium
+31,39605,78,18,Boston,Basic
+29,130254,94,4,Boston,Premium
+50,120639,87,7,New York,Basic
+47,34947,76,4,Chicago,Standard
+24,82053,25,6,Boston,Basic
+57,87566,92,9,New York,Premium
+27,86319,67,3,Chicago,Premium
+55,140271,18,0,New York,Basic
+18,48080,13,10,New York,Premium
+55,66761,88,17,New York,Basic
+54,51711,28,7,Boston,Premium
+54,59290,77,21,New York,Standard
+49,138852,14,9,Chicago,Standard
+40,142886,29,22,Boston,Basic
+51,35357,29,5,New York,Basic
+31,105851,29,13,New York,Premium
+54,57942,68,19,Boston,Standard
+44,53107,92,1,New York,Standard
+39,65047,92,23,Chicago,Basic
+41,53326,75,9,New York,Basic
+44,88823,21,12,Boston,Basic
+19,149473,97,15,New York,Basic
+24,100373,55,16,New York,Premium
+29,116789,55,0,New York,Standard
+23,89194,71,21,New York,Basic
+38,31668,77,15,Chicago,Standard
+49,40093,96,24,Chicago,Premium
+48,62264,59,11,Chicago,Premium
+40,59240,62,15,New York,Standard
+58,130869,75,11,Chicago,Basic
+44,131230,26,22,Boston,Standard
+21,132494,31,20,New York,Basic
+53,106510,63,22,New York,Premium
+45,96740,7,12,Boston,Standard
+47,107897,33,19,Boston,Premium
+44,78816,72,8,New York,Basic
+44,110424,98,11,Chicago,Premium
+22,125333,52,19,Chicago,Premium
+44,121548,40,2,Boston,Basic
+55,103659,45,17,Chicago,Standard
+32,36973,69,0,Chicago,Basic
+46,116993,55,14,Chicago,Premium
+19,73993,3,11,New York,Premium
+34,119240,54,11,Chicago,Basic
+38,94743,41,12,Boston,Standard
+64,135742,71,12,Chicago,Premium
+28,70614,88,10,Chicago,Basic
+30,141767,97,11,New York,Premium
+37,131337,62,14,Boston,Premium
+64,69732,37,19,New York,Premium
+58,87908,45,13,New York,Standard
+19,93761,18,16,Boston,Premium
+28,122235,94,20,Chicago,Standard
+56,112698,85,24,Chicago,Premium
+20,132241,86,2,Boston,Premium
+58,74384,33,17,New York,Basic
+31,90574,33,5,Boston,Premium
+61,81703,86,4,Chicago,Basic
+31,139146,55,19,Chicago,Standard
+38,66597,71,1,New York,Standard
+49,100454,49,21,New York,Standard
+23,44419,45,19,Chicago,Standard
+44,132032,64,24,New York,Basic
+41,76106,82,16,New York,Basic
+54,70870,34,21,New York,Standard
+64,99950,81,2,Boston,Premium
+49,89858,25,22,Boston,Basic
+37,131757,41,4,Boston,Basic
+37,93769,92,7,New York,Standard
+37,92039,96,3,Chicago,Premium
+56,42597,93,10,Chicago,Basic
+33,32632,32,18,Boston,Standard
+25,77826,85,6,New York,Basic
+33,149784,94,20,Boston,Premium
+19,140080,98,15,Chicago,Basic
+22,105477,3,15,Boston,Premium
+22,105699,75,23,New York,Premium
+54,76980,100,10,Boston,Standard
+51,51300,77,8,Boston,Premium
+50,31025,24,24,Boston,Basic
+39,70662,77,13,Boston,Basic
+51,67976,11,15,New York,Basic
+25,52992,49,7,Chicago,Premium
+60,61100,63,5,Boston,Basic
+41,32978,46,4,Boston,Premium
+62,102955,70,5,Boston,Standard
+25,141295,25,4,Boston,Standard
+41,112895,61,18,New York,Premium
+50,83784,65,1,Chicago,Standard
+41,80432,64,15,New York,Standard
+38,66904,29,23,Boston,Premium
+25,47088,31,19,New York,Standard
+35,101817,26,10,New York,Basic
+29,97982,47,1,New York,Standard
+32,30877,59,20,Chicago,Basic
+50,79862,37,0,Boston,Standard
+47,63362,41,17,Boston,Standard
+46,50433,29,16,Chicago,Premium
+35,114364,22,4,New York,Basic
+63,93099,66,18,Boston,Premium
+22,106052,82,4,Boston,Premium
+34,115617,30,5,Boston,Standard
+23,147816,87,20,New York,Standard
+33,126331,58,24,Chicago,Premium
+63,104442,17,6,New York,Standard
+35,135482,37,23,Chicago,Premium
+60,87300,1,22,Chicago,Premium
+41,148171,4,19,Boston,Standard
+50,121371,34,3,New York,Standard
+39,108106,46,7,New York,Premium
+30,138399,80,16,Chicago,Premium
+53,91809,14,24,Chicago,Standard
+63,116483,84,20,Chicago,Standard
+30,64167,24,10,New York,Premium
+54,145585,14,5,Boston,Basic
+30,104804,70,24,New York,Basic
+51,123840,78,6,Chicago,Basic
+55,85288,61,8,Boston,Premium
+39,134016,12,24,Chicago,Premium
+52,38901,12,14,Chicago,Standard
+30,43692,40,6,Chicago,Basic
+21,90853,46,0,Boston,Standard
+22,117889,100,10,Boston,Premium
+39,127106,29,24,Boston,Basic
+60,82810,20,10,New York,Premium
+23,107960,95,17,New York,Basic
+39,96372,16,6,Boston,Standard
+51,145382,3,19,Chicago,Standard
+27,108492,43,19,Boston,Standard
+51,80021,41,15,Chicago,Premium
+32,146377,62,19,New York,Premium
+56,42870,88,14,Boston,Basic
+45,148149,94,9,Boston,Standard
+43,48481,29,18,Boston,Basic
+26,64587,99,20,New York,Basic
+39,128576,64,21,New York,Basic
+58,118050,7,5,Chicago,Premium
+18,146442,94,16,Boston,Basic
+53,119998,14,0,New York,Basic
+41,106441,59,14,New York,Premium
+51,71579,80,14,New York,Standard
+49,30565,25,9,Chicago,Premium
+38,44864,28,24,New York,Standard
+32,65733,48,22,Chicago,Standard
+47,34913,89,0,New York,Standard
+24,90981,23,5,Boston,Premium
+45,123281,67,5,New York,Standard
+22,145590,46,22,Chicago,Standard
+48,88763,12,12,New York,Standard
+47,135000,72,18,Boston,Premium
+21,148264,84,20,New York,Basic
+53,133179,58,19,New York,Premium
+37,85796,18,2,New York,Standard
+54,69031,16,3,Chicago,Standard
+19,147350,43,9,Boston,Premium
+26,59029,51,8,Boston,Basic
+41,79389,56,18,Boston,Premium
+26,38883,25,3,Chicago,Standard
+33,125241,51,9,Boston,Premium
+49,107980,30,5,Boston,Premium
+24,40178,69,4,New York,Premium
+49,56631,80,4,New York,Basic
+22,96655,66,4,New York,Basic
+26,94849,1,14,Boston,Standard
+45,126247,100,10,New York,Basic
+55,61931,3,10,New York,Standard
+26,140964,100,11,New York,Basic
+32,83336,4,18,New York,Premium
+61,128709,52,21,Chicago,Premium
+64,58605,11,13,Boston,Standard
+45,34436,10,16,Chicago,Standard
+39,36606,69,18,Boston,Premium
+34,74724,73,17,Chicago,Premium
+46,144378,12,3,New York,Standard
+45,35843,98,24,Boston,Premium
+31,74277,33,4,Chicago,Basic
+19,43113,32,10,Boston,Premium
+25,141787,30,16,Chicago,Basic
+63,111036,47,10,New York,Premium
+37,121522,18,6,New York,Premium
+40,115590,43,23,Chicago,Basic
+39,108843,21,1,New York,Basic
+54,122846,6,6,Chicago,Standard
+21,30974,37,24,Chicago,Premium
+21,133854,68,18,Chicago,Basic
+30,118783,77,2,Boston,Standard
+40,118731,36,18,Chicago,Standard
+49,77212,33,24,New York,Standard
+41,126104,79,2,Boston,Standard
+38,75818,69,10,New York,Standard
+62,35875,84,11,Chicago,Premium
+25,138938,91,3,Chicago,Basic
+44,58144,83,5,Chicago,Standard
+43,42228,94,4,Chicago,Basic
+40,104627,42,4,New York,Basic
+55,58038,40,10,New York,Standard
+30,132975,33,11,Chicago,Standard
+62,83250,24,5,Boston,Premium
+33,30540,75,7,New York,Standard
+43,144206,72,4,Chicago,Standard
+42,91755,81,19,Chicago,Standard
+57,61557,17,5,Boston,Basic
+38,111274,50,22,Chicago,Premium
+31,93673,23,13,New York,Basic
+19,33552,90,20,New York,Standard
+35,121157,27,15,New York,Basic
+56,78162,15,6,Boston,Standard
+18,113978,57,15,New York,Basic
+60,137476,88,6,New York,Premium
+43,103273,92,2,Chicago,Basic
+24,110593,10,6,Chicago,Standard
+32,60558,33,6,Chicago,Premium
+44,58519,16,3,Chicago,Standard
+32,79800,31,0,Chicago,Basic
+23,132333,54,23,Boston,Premium
+49,92903,29,12,Boston,Standard
+49,71763,7,10,Chicago,Standard
+23,123553,52,23,Boston,Basic
+31,132401,6,5,New York,Premium
+29,138304,23,10,Chicago,Premium
+48,65873,1,21,New York,Premium
+52,115156,9,15,Chicago,Premium
+52,100838,44,9,Boston,Basic
+62,83876,86,6,Chicago,Standard
+54,77632,78,0,New York,Basic
+33,43746,10,2,Boston,Basic
+23,62979,4,4,Boston,Standard
+46,95959,34,19,Boston,Standard
+61,136386,66,15,New York,Premium
+63,133960,75,10,Chicago,Standard
+28,52511,83,19,Boston,Premium
+29,111518,35,4,Chicago,Premium
+19,40177,17,5,Boston,Basic
+24,111001,3,9,New York,Basic
+44,71031,15,22,Chicago,Premium
+43,83981,7,15,New York,Premium
+35,116116,87,21,New York,Standard
+32,80986,27,6,Chicago,Premium
+57,126891,83,21,Chicago,Standard
+39,94029,56,1,Chicago,Premium
+55,149849,54,5,Boston,Basic
+63,106588,46,13,Chicago,Standard
+32,65563,82,1,New York,Premium
+27,123034,5,21,Chicago,Premium
+62,78953,10,21,Boston,Premium
+47,94100,43,13,New York,Basic
+31,46418,40,7,Boston,Premium
+47,44321,55,2,Boston,Premium
+42,98984,74,15,New York,Premium
+60,52402,59,13,Boston,Basic
+30,149709,26,18,Boston,Premium
+64,132680,33,15,New York,Premium
+61,114105,76,3,New York,Premium
+26,118163,21,3,Chicago,Basic
+25,101425,51,19,Boston,Premium
+43,37234,54,3,Boston,Basic
+20,77084,76,23,Boston,Premium
+32,89496,72,2,Boston,Basic
+38,139835,47,18,Boston,Premium
+63,56338,31,24,Boston,Standard
+64,89629,37,11,Chicago,Standard
+25,71287,42,1,Chicago,Standard
+59,46124,22,21,New York,Standard
+22,42362,63,4,Chicago,Basic
+53,73845,21,13,Chicago,Premium
+57,39890,65,24,New York,Premium
+59,38060,76,18,Chicago,Standard
+28,72104,97,1,Boston,Premium
+59,54237,12,20,Chicago,Standard
+23,96577,76,4,Boston,Basic
+42,32120,9,18,Chicago,Basic
+40,66217,34,15,New York,Basic
+32,84393,18,7,New York,Premium
+19,145577,17,10,Chicago,Premium
+54,106144,18,2,Boston,Basic
+33,135686,5,24,Boston,Standard
+49,71195,83,5,New York,Standard
+37,83965,7,7,New York,Premium
+35,80445,40,12,Chicago,Basic
+59,136487,70,16,New York,Standard
+22,145105,100,12,Boston,Standard
+52,145480,86,12,New York,Basic
+53,120235,14,14,New York,Basic
+35,90373,99,21,New York,Premium
+30,94902,66,9,Chicago,Premium
+18,147661,18,20,Chicago,Basic
+62,64144,45,19,New York,Standard
+62,71604,92,24,Boston,Premium
+29,137639,40,22,Boston,Premium
+19,76358,19,19,Boston,Basic
+23,58211,88,6,Chicago,Standard
+21,97256,96,19,New York,Basic
+57,69041,98,18,New York,Standard
+59,136904,96,7,Boston,Premium
+25,139087,88,16,Boston,Standard
+53,66721,46,6,New York,Basic
+26,93545,20,13,Chicago,Basic
+35,148079,62,19,New York,Standard
+46,119078,23,4,New York,Standard
+51,55875,48,8,Boston,Premium
+59,100889,66,19,Boston,Basic
+20,104386,95,11,New York,Standard
+27,108412,29,24,New York,Premium
+31,33001,26,0,New York,Standard
+32,65925,74,18,Boston,Standard
+64,132553,1,20,Boston,Standard
+54,58964,57,22,New York,Standard
+33,65963,75,3,Boston,Standard
+63,68699,56,24,Chicago,Premium
+41,51286,39,9,New York,Basic
+41,48652,83,8,Chicago,Premium
+38,71641,38,8,New York,Standard
+24,134917,72,15,New York,Standard
+61,30184,47,16,New York,Premium
+18,63989,3,11,New York,Standard
+26,37275,54,1,New York,Basic
+28,97378,5,24,Boston,Premium
+31,60072,94,5,Boston,Premium
+24,125036,61,2,Chicago,Standard
+18,100202,38,14,Boston,Basic
+49,124058,49,10,Boston,Basic
+63,106188,62,15,Boston,Premium
+23,82606,27,21,New York,Basic
+31,133316,29,2,Chicago,Premium
+41,87150,42,7,New York,Premium
+61,143992,26,12,Chicago,Standard
+50,149364,76,19,Chicago,Standard
+54,100682,11,15,Chicago,Basic
+45,110951,83,9,Boston,Basic
+37,60679,35,15,New York,Basic
+27,127756,57,24,Chicago,Basic
+58,110591,16,12,New York,Standard
+55,138306,39,22,Boston,Basic
+19,62040,76,19,Chicago,Basic
+51,124510,28,7,Chicago,Standard
+21,86433,14,6,Chicago,Standard
+52,52221,53,19,New York,Basic
+56,50543,17,5,Chicago,Basic
+24,97460,32,8,New York,Premium
+38,68333,46,5,Boston,Premium
+23,42227,57,15,Chicago,Standard
+44,81257,64,7,Boston,Premium
+61,108350,68,16,Chicago,Basic
+21,68273,85,23,Boston,Premium
+36,144641,7,20,New York,Premium
+63,123545,37,23,New York,Premium
+32,91527,1,0,Boston,Premium
+24,142158,1,11,Chicago,Standard
+40,81956,22,5,Boston,Standard
+41,46760,60,22,Chicago,Basic
+49,34301,90,17,Boston,Premium
+32,142562,78,8,New York,Standard
+62,145172,65,14,New York,Premium
+42,118710,78,15,Boston,Premium
+31,42360,18,12,Chicago,Basic
+63,65238,84,11,Chicago,Basic
+61,34929,90,1,New York,Standard
+41,36149,10,11,Boston,Standard
+19,59527,47,8,Chicago,Standard
+46,98657,84,20,Boston,Basic
+44,37863,48,21,New York,Basic
+24,148152,85,18,Boston,Basic
+47,84614,94,0,New York,Premium
+57,61661,48,21,New York,Premium
+22,91930,6,9,Boston,Standard
+51,124818,35,10,New York,Standard
+24,67508,22,23,Boston,Basic
+53,35701,48,21,Boston,Standard
+37,36115,59,1,Boston,Basic
+18,132238,47,8,Boston,Basic
+63,43392,20,18,New York,Premium
+25,106267,31,13,Chicago,Basic
+46,76140,68,6,Chicago,Premium
+26,123302,3,13,Chicago,Premium
+61,37263,22,21,Chicago,Basic
+52,137735,90,5,Boston,Premium
+55,113782,10,18,Chicago,Premium
+38,83913,42,18,Boston,Standard
+39,54842,21,22,New York,Basic
+47,147257,11,7,Chicago,Basic
+54,66248,43,5,New York,Premium
+57,88861,53,13,Chicago,Basic
+18,77295,18,13,Boston,Standard
+49,57666,8,10,Chicago,Basic
+23,79993,14,19,Boston,Premium
+31,48178,66,19,Boston,Standard
+56,30199,87,6,New York,Basic
+29,64799,19,19,Chicago,Basic
+55,43448,33,5,New York,Standard
+39,79773,35,10,Boston,Premium
+28,133531,37,0,Boston,Basic
+33,49508,25,8,Boston,Basic
+42,30147,6,23,New York,Standard
+53,43331,53,11,Boston,Standard
+46,90980,36,17,Boston,Premium
+61,62980,35,2,New York,Premium
+58,88740,27,15,New York,Standard
+53,33509,93,9,Chicago,Basic
+46,69971,62,18,New York,Basic
+31,79216,42,23,New York,Standard
+37,81759,21,13,Boston,Basic
+23,96138,81,2,New York,Standard
+35,123669,89,11,Boston,Premium
+61,86067,4,3,New York,Standard
+38,130944,93,11,Boston,Basic
+23,93568,70,1,Chicago,Standard
+48,61241,10,16,Boston,Basic
+63,57482,76,7,Chicago,Basic
+58,68698,11,5,Chicago,Standard
+30,101695,6,0,New York,Premium
+39,59097,12,22,Boston,Standard
+42,139700,46,20,New York,Basic
+29,87583,62,20,Boston,Basic
+30,133592,41,1,New York,Premium
+29,111991,13,8,Chicago,Standard
+64,70002,20,24,New York,Premium
+53,57390,86,14,Boston,Standard
+57,119273,97,3,New York,Standard
+56,69688,76,3,Chicago,Standard
+63,59624,11,6,Chicago,Premium
+22,141646,82,24,Chicago,Standard
+59,87915,70,4,Boston,Premium
+21,35828,53,22,New York,Standard
+40,89372,15,16,Chicago,Premium
+45,85292,100,23,Boston,Premium
+34,133676,45,20,Chicago,Premium
+24,115386,5,8,Chicago,Premium
+27,52962,21,20,Boston,Standard
+56,48054,41,4,Chicago,Standard
+32,102431,7,7,Chicago,Premium
+32,35684,33,5,Boston,Basic
+61,68281,47,3,New York,Premium
+24,46584,95,2,New York,Basic
+61,32467,9,4,Boston,Basic
+61,140258,58,3,Boston,Basic
+46,40778,92,9,New York,Premium
+25,31111,81,1,New York,Standard
+25,141947,93,1,Chicago,Premium
+31,52598,18,24,Chicago,Premium
+45,127986,81,2,New York,Basic
+25,33754,98,1,Boston,Standard
+39,48426,33,0,New York,Basic
+23,43275,50,3,Chicago,Standard
+43,114751,54,13,Chicago,Standard
+18,104417,50,20,Chicago,Standard
+51,87060,29,18,Boston,Basic
+20,58996,98,14,Boston,Basic
+27,40663,96,2,Chicago,Basic
+26,98305,39,19,Boston,Standard
+57,57685,81,0,Boston,Basic
+20,100823,40,15,Chicago,Standard
+38,112496,80,10,Boston,Basic
+45,131932,59,22,Chicago,Basic
+42,89278,48,7,Boston,Basic
+49,30568,13,15,Chicago,Standard
+55,63680,66,10,New York,Premium
+36,132404,33,13,New York,Premium
+56,93990,22,23,New York,Premium
+32,104294,20,17,Boston,Premium
+64,84938,99,10,Chicago,Premium
+41,49529,11,11,New York,Premium
+52,137604,80,17,New York,Basic
+59,122752,87,8,Chicago,Basic
+55,149422,4,4,Chicago,Premium
+58,132658,59,11,Boston,Basic
+43,64935,58,1,Boston,Premium
+20,60511,36,4,Boston,Basic
+41,59816,67,10,New York,Standard
+26,140255,41,19,New York,Basic
+59,96832,44,19,Chicago,Basic
+29,84534,44,6,Boston,Premium
+28,146191,81,10,Chicago,Basic
+29,102410,64,3,Chicago,Premium
+48,139131,38,18,New York,Basic
+44,148157,93,6,New York,Basic
+62,39533,81,19,Chicago,Standard
+37,73384,94,21,New York,Standard
+31,118096,74,17,Boston,Basic
+20,127579,40,8,Chicago,Standard
+18,47818,78,23,Chicago,Standard
+35,68207,33,17,Chicago,Premium
+61,95780,28,16,New York,Premium
+42,125905,46,21,New York,Standard
+59,43556,97,22,New York,Premium
+22,102088,57,1,New York,Premium
+22,65573,39,22,New York,Premium
+57,55962,47,19,Chicago,Standard
+23,91847,30,5,New York,Standard
+20,79683,66,7,Chicago,Basic
+36,106285,36,18,Boston,Premium
+61,68116,56,5,Boston,Standard
+50,128793,37,11,New York,Basic
+22,39373,33,17,New York,Standard
+57,133425,98,16,Boston,Standard
+57,33580,35,22,New York,Standard
+55,118307,8,2,Chicago,Basic
+60,71577,38,7,New York,Premium
+29,76000,54,24,New York,Premium
+64,32284,10,14,Chicago,Premium
+33,114252,31,6,Boston,Standard
+55,49858,17,7,New York,Premium
+45,109098,51,8,Chicago,Premium
+54,117021,73,13,New York,Standard
+47,131428,97,7,Chicago,Standard
+48,114970,39,15,Chicago,Standard
+46,66180,87,11,Chicago,Premium
+54,118629,22,15,Chicago,Standard
+52,129114,79,3,New York,Basic
+24,68058,57,15,Chicago,Premium
+56,44901,76,23,New York,Premium
+43,136802,76,3,Boston,Basic
+33,47752,54,8,New York,Premium
+42,101259,26,17,Boston,Premium
+63,58353,53,15,Chicago,Premium
+58,45123,83,16,Boston,Basic
+57,123169,98,13,New York,Basic
+39,47246,93,17,New York,Basic
+54,110427,19,15,Chicago,Premium
+36,113171,60,1,Boston,Basic
+50,37227,11,18,Boston,Premium
+48,50753,67,11,Boston,Standard
+29,125323,100,1,New York,Standard
+30,90875,6,10,Boston,Basic
+20,44562,66,10,Boston,Standard
+24,149012,95,2,Chicago,Basic
+38,61798,85,24,Boston,Basic
+40,30480,40,5,Chicago,Basic
+25,140899,11,8,Chicago,Basic
+37,31989,93,11,New York,Standard
+46,96403,93,20,Boston,Basic
+28,149170,58,18,Boston,Standard
+33,99337,98,19,New York,Premium
+35,100156,1,5,New York,Basic
+41,76580,62,21,Chicago,Premium
+35,45229,4,20,Boston,Basic
+52,98723,94,11,New York,Premium
+33,137676,69,13,New York,Premium
+38,40932,92,0,New York,Premium
+35,135645,57,19,New York,Basic
+26,79805,9,24,New York,Standard
+50,94344,3,11,Chicago,Premium
+29,49848,34,13,Chicago,Basic
+31,104615,75,12,Boston,Premium
+55,51882,16,2,Boston,Basic
+62,62782,86,15,Chicago,Standard
+49,116593,24,18,Chicago,Standard
+61,36062,50,23,New York,Basic
+58,83661,21,23,Chicago,Standard
+40,101348,47,12,New York,Standard
+54,45843,46,23,New York,Premium
+33,65370,1,13,Boston,Basic
+39,71220,57,16,Chicago,Standard
+43,109634,79,15,New York,Standard
+63,147205,94,24,New York,Standard
+57,130349,34,18,New York,Standard
+40,52771,89,3,Boston,Standard
+48,32179,88,1,Chicago,Standard
+27,36229,99,10,New York,Basic
+55,101485,38,12,New York,Premium
+43,48751,86,16,New York,Basic
+43,57753,57,12,New York,Basic
+54,131686,6,12,New York,Standard
+47,134866,28,23,Boston,Standard
+21,130683,68,8,Boston,Premium
+31,60439,17,12,Boston,Standard
+26,104362,44,13,Chicago,Basic
+52,103292,78,11,Boston,Basic
+19,52229,15,24,New York,Standard
+27,96424,50,24,Boston,Premium
+46,93030,22,12,New York,Premium
+50,77539,54,11,Chicago,Premium
+41,120199,25,14,New York,Basic
+58,111314,97,4,New York,Standard
+61,93918,8,10,Chicago,Standard
+24,117092,97,5,Boston,Standard
+62,121573,80,3,New York,Premium
+46,98032,86,2,Chicago,Premium
+47,62120,86,14,New York,Standard
+22,121010,19,0,Chicago,Premium
+47,116113,94,16,Chicago,Premium
+52,148010,60,10,Boston,Basic
+45,47974,97,9,Boston,Premium
+21,80312,88,19,Boston,Premium
+42,140907,58,13,Boston,Premium
+61,91749,38,18,New York,Basic
+52,143114,12,17,New York,Basic
+24,31496,11,0,New York,Standard
+63,34220,39,5,Chicago,Premium
+63,125523,82,14,New York,Premium
+25,73011,51,24,Boston,Premium
+55,92427,49,3,Chicago,Premium
+37,81361,25,2,Chicago,Standard
+45,78955,57,23,New York,Basic
+38,142736,64,24,New York,Standard
+54,41288,99,4,Chicago,Basic
+64,122666,73,10,New York,Premium
+55,136758,61,15,New York,Premium
+61,108889,92,4,Chicago,Standard
+62,77400,43,8,Chicago,Basic
+22,49201,94,9,Chicago,Premium
+29,111909,37,16,Chicago,Basic
+51,86255,13,7,New York,Basic
+45,47924,42,10,New York,Standard
+20,73158,13,7,New York,Standard
+22,145385,12,18,New York,Premium
+42,61846,89,3,Chicago,Premium
+46,51413,80,5,New York,Premium
+25,111837,23,6,Boston,Basic
+26,53945,84,22,Chicago,Premium
+24,140389,7,23,Chicago,Basic
+44,133077,29,12,New York,Standard
+18,148023,71,3,Boston,Premium
+44,139509,31,18,Boston,Basic
+40,59251,74,12,Chicago,Premium
+39,55457,88,21,Boston,Standard
+49,71116,7,8,New York,Basic
+42,86376,3,24,Chicago,Standard
+52,135599,95,20,Chicago,Premium
+53,118019,53,5,Boston,Premium
+61,107332,51,18,New York,Standard
+55,135403,47,7,Boston,Premium
+42,107506,44,8,Chicago,Basic
+41,75486,70,6,Chicago,Standard
+29,79560,58,17,Boston,Basic
+46,92042,17,6,New York,Premium
+24,40652,63,15,Boston,Standard
+61,119005,67,14,Chicago,Premium
+57,108333,12,18,Chicago,Standard
+23,117736,38,24,New York,Premium
+54,94073,80,0,New York,Basic
+23,123955,62,24,Boston,Basic
+51,143970,14,2,New York,Premium
+22,98392,5,13,Chicago,Basic
+40,83326,59,8,New York,Premium
+48,42553,47,15,Boston,Premium
+52,123441,97,18,Chicago,Standard
+37,138476,53,21,Chicago,Basic
+61,113938,94,10,Chicago,Standard
+54,133868,22,23,New York,Premium
+27,133343,45,8,Chicago,Premium
+49,125771,14,5,Boston,Premium
+52,90345,58,9,New York,Basic
+33,41983,19,13,Boston,Standard
+52,30389,50,16,Boston,Basic
+60,54527,35,20,Boston,Basic
+56,81722,19,5,New York,Standard
+53,119232,10,7,Boston,Premium
+47,84696,52,23,Boston,Standard
+30,32776,95,10,New York,Premium
+55,55241,20,6,Chicago,Basic
+35,147506,41,24,New York,Basic
+43,148562,23,11,Chicago,Premium
+32,75257,81,24,New York,Basic
+32,126598,42,22,Chicago,Standard
+25,116317,98,22,Boston,Basic
+63,141752,25,14,New York,Standard
+24,136508,9,19,New York,Basic
+22,105448,59,24,Chicago,Basic
+61,77355,66,6,Chicago,Basic
+44,105199,100,0,New York,Basic
+38,68295,88,8,Boston,Premium
+52,71770,89,15,Boston,Basic
+36,103048,64,13,New York,Premium
+24,98567,36,2,Boston,Premium
+52,99718,43,14,Chicago,Basic
+26,76161,14,4,Chicago,Basic
+43,79096,44,12,Chicago,Basic
+62,31223,37,14,New York,Basic
+61,102212,4,15,New York,Basic
+34,99094,21,10,Boston,Basic
+54,142245,54,10,New York,Premium
+46,90513,37,16,Boston,Basic
+40,86116,100,18,New York,Basic
+24,38121,48,20,New York,Premium
+35,53609,96,8,New York,Premium
+48,70564,67,10,New York,Basic
+64,75264,5,8,Chicago,Basic
+18,73522,21,13,New York,Premium
+51,77292,71,3,Chicago,Basic
+57,122270,55,10,New York,Premium
+62,45733,31,4,New York,Standard
+37,69871,53,13,Boston,Premium
+23,49544,91,21,Chicago,Basic
+30,66935,39,24,New York,Standard
+57,112147,5,11,New York,Basic
+59,35611,32,1,Chicago,Basic
+47,70737,94,5,Boston,Basic
+23,32842,77,2,Boston,Standard
+23,144587,84,18,Chicago,Standard
+40,117271,92,24,Chicago,Premium
+45,59231,12,13,Boston,Premium
+19,53783,29,4,Boston,Premium
+50,41870,6,0,New York,Premium
+43,86745,1,24,New York,Premium
+18,120420,84,7,Boston,Standard
+22,100105,94,2,New York,Standard
+39,135724,16,4,Chicago,Basic
+51,71258,73,6,Chicago,Premium
+56,63373,54,16,New York,Standard
+38,87366,7,22,Boston,Premium
+31,54250,92,6,New York,Basic
+63,147077,88,17,Boston,Standard
+39,52291,57,1,New York,Premium
+32,87464,71,0,Boston,Premium
+38,92641,40,1,Boston,Premium
+18,36845,80,23,Boston,Basic
+32,86209,45,14,Boston,Premium
+42,84564,99,20,New York,Premium
+61,61132,7,0,Chicago,Standard
+52,45356,18,0,Chicago,Basic
+54,35420,97,21,Chicago,Basic
+43,31029,29,2,Boston,Premium
+23,87778,32,3,Chicago,Standard
+36,40780,80,12,Boston,Premium
+64,145119,19,15,Chicago,Premium
+20,59369,52,5,New York,Standard
+59,108302,29,11,New York,Premium
+50,110818,20,16,Boston,Basic
+31,89460,97,11,Boston,Standard
+54,136033,20,9,Chicago,Premium
+57,43283,10,1,New York,Basic
+20,58083,68,11,Chicago,Premium
+23,60292,87,20,New York,Standard
+49,46249,13,15,Boston,Premium
+64,65372,71,22,Chicago,Premium
+19,67522,55,3,Boston,Premium
+49,121776,84,0,Chicago,Standard
+24,66195,13,13,Chicago,Standard
+48,135205,98,4,Chicago,Basic
+47,122720,62,14,Boston,Premium
+22,138197,85,22,Boston,Premium
+49,42626,37,8,New York,Basic
+60,148148,95,13,Boston,Standard
+58,103675,63,17,Chicago,Basic
+19,147884,13,3,Boston,Premium
+29,72581,93,22,Boston,Basic
+29,144359,80,5,New York,Basic
+39,100632,31,20,Boston,Standard
+24,38618,55,16,New York,Basic
+58,79214,39,3,Chicago,Basic
+54,46535,55,18,Boston,Standard
+55,142953,97,4,New York,Standard
+27,66535,90,14,New York,Basic
+18,56683,22,23,Chicago,Basic
+60,96347,98,23,Chicago,Standard
+31,81019,44,21,Chicago,Standard
+48,41637,71,12,New York,Standard
+60,127979,77,13,New York,Premium
+19,131495,49,7,New York,Basic
+18,119155,46,23,Chicago,Standard
+18,104010,46,11,Chicago,Basic
+25,78306,87,19,Chicago,Basic
+20,95083,39,8,New York,Standard
+56,92519,28,18,New York,Premium
+46,49837,37,5,Chicago,Basic
+64,39817,20,18,Chicago,Basic
+55,60390,40,1,Chicago,Premium
+63,84520,12,2,New York,Basic
+29,49237,9,8,New York,Standard
+31,42800,73,12,New York,Premium
+57,132231,8,17,Chicago,Premium
+29,74999,57,8,Chicago,Premium
+20,100107,78,0,Boston,Premium
+49,92883,73,8,New York,Premium
+55,118215,45,10,Chicago,Standard
+63,118777,20,13,New York,Premium
+61,65523,94,16,Chicago,Premium
+23,131748,84,6,Chicago,Premium
+54,74550,62,15,Chicago,Basic
+57,130224,9,15,Chicago,Standard
+50,78582,4,19,Boston,Premium
+56,43319,32,13,Boston,Standard
+57,121201,16,20,New York,Standard
+38,33619,87,5,Chicago,Standard
+19,122682,21,17,Chicago,Standard
+39,35179,29,1,New York,Standard
+27,54817,98,2,Chicago,Premium
+23,102403,82,21,New York,Standard
+23,142984,22,11,Boston,Basic
+50,79017,39,15,New York,Standard
+41,44478,52,15,Boston,Basic
+43,57949,67,17,Boston,Standard
+53,137534,94,6,Boston,Basic
+43,117208,88,4,Chicago,Premium
+47,42047,98,1,Chicago,Basic
+22,76187,5,21,Boston,Basic
+58,61744,24,5,Chicago,Standard
+39,51339,57,14,Boston,Standard
+25,131577,5,11,New York,Basic
+56,104125,36,4,New York,Basic
+52,51539,16,10,New York,Standard
+20,108083,94,2,Chicago,Standard
+27,79628,7,4,Boston,Basic
+18,37377,15,3,Boston,Premium
+30,83983,20,20,Boston,Basic
+22,52227,15,14,Chicago,Standard
+51,59431,57,23,Boston,Premium
+42,135479,37,10,New York,Basic
+64,115229,92,5,New York,Basic
+53,46090,27,15,Boston,Premium
+46,132160,54,23,Boston,Standard
+41,98916,67,13,Chicago,Basic
+20,134949,63,0,Boston,Standard
+21,119649,80,7,Chicago,Premium
+46,70718,21,23,Boston,Standard
+18,94184,51,12,Boston,Standard
+19,93702,81,23,Boston,Basic
+28,116392,87,12,Boston,Basic
+59,59808,62,0,Chicago,Standard
+39,69970,66,21,New York,Basic
+51,59375,87,19,Boston,Basic
+37,65537,63,17,New York,Premium
+26,49350,95,24,Chicago,Standard
+35,34385,13,4,Chicago,Standard
+22,142802,35,22,Boston,Premium
+54,38917,12,5,Chicago,Basic
+26,136558,10,24,Boston,Premium
+35,30369,48,4,New York,Standard
+64,123283,23,13,Boston,Basic
+45,69408,41,19,Chicago,Premium
+39,92119,44,1,New York,Basic
+43,63866,63,1,New York,Basic
+54,88872,95,21,New York,Basic
+29,84187,85,1,Chicago,Standard
+47,93569,38,15,Boston,Standard
+59,77193,33,23,Chicago,Basic
+44,94388,78,15,Chicago,Standard
+38,129055,13,12,Boston,Premium
+24,82147,55,10,Chicago,Standard
+29,73365,43,15,New York,Standard
+62,45810,19,14,New York,Basic
+43,73166,62,12,Boston,Standard
+32,45079,33,3,Boston,Premium
+37,51900,19,16,New York,Basic
+45,144269,66,18,New York,Basic
+43,40729,18,17,New York,Standard
+50,87843,68,1,Chicago,Premium
+30,130116,17,17,Chicago,Premium
+48,144384,44,18,Chicago,Basic
+38,47605,81,4,Boston,Standard
+62,49629,23,21,Boston,Basic
+25,74711,77,13,Chicago,Basic
+24,96529,73,11,Boston,Premium
+39,145176,91,18,New York,Standard
+41,54926,17,12,Boston,Basic
+50,49727,72,13,Chicago,Basic
+36,60382,94,7,Boston,Premium
+60,134918,77,23,Chicago,Basic
+40,33606,19,24,Chicago,Premium
+24,75616,83,3,New York,Basic
+23,44274,11,18,Chicago,Basic
+63,48848,59,0,Boston,Basic
+24,140021,50,9,Boston,Standard
+62,30199,54,24,New York,Standard
+31,68583,52,4,Boston,Premium
+22,139850,4,9,New York,Premium
+32,102975,51,5,New York,Standard
+46,38610,94,18,Chicago,Basic
+38,85801,44,11,New York,Premium
+54,146513,28,14,Boston,Standard
+46,78054,100,23,New York,Standard
+36,93435,10,13,New York,Basic
+47,93826,49,18,Boston,Standard
+63,109253,52,2,Chicago,Premium
+37,52468,48,5,Chicago,Standard
+25,130762,93,23,Boston,Basic
+37,148632,43,21,Boston,Premium
+57,47106,98,16,Chicago,Standard
+28,128196,7,9,New York,Basic
+62,128029,74,4,Chicago,Standard
+45,118993,60,21,New York,Basic
+46,74505,25,19,New York,Standard
+32,86251,23,6,Boston,Premium
+61,130705,72,14,New York,Basic
+19,48345,64,15,Chicago,Basic
+32,129449,62,11,Chicago,Standard
+37,140479,6,23,Boston,Basic
+40,111824,60,3,Chicago,Premium
+40,70966,99,6,Chicago,Basic
+24,97098,2,2,Chicago,Standard
+28,36012,47,17,Chicago,Premium
+22,141816,50,16,Boston,Standard
+44,71088,90,24,New York,Basic
+34,36851,29,13,Chicago,Basic
+44,125334,48,3,Boston,Premium
+45,108906,72,11,Chicago,Premium
+50,104725,7,2,Chicago,Standard
+43,36491,81,16,New York,Standard
+48,120100,83,16,Boston,Standard
+45,106478,72,21,New York,Basic
+48,125236,65,8,New York,Basic
+46,129279,75,7,Chicago,Standard
+32,55434,79,1,Chicago,Premium
+29,55276,91,10,Chicago,Standard
+55,140853,43,11,Chicago,Premium
+34,93723,46,18,Boston,Basic
+43,82558,64,18,Boston,Premium
+27,64464,20,3,Chicago,Standard
+38,106681,86,7,Boston,Premium
+42,120475,78,12,Boston,Basic
+47,30277,64,8,New York,Basic
+42,96316,31,0,Chicago,Standard
+34,149204,35,21,Chicago,Standard
+63,63676,44,18,Chicago,Standard
+42,63707,67,13,Boston,Basic
