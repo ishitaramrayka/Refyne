@@ -1,4 +1,3 @@
-
 import gymnasium as gym
 from gymnasium import spaces
 
@@ -93,7 +92,12 @@ class DataCleaningEnv(gym.Env):
         self.current_dataset = None
         self.current_step = 0
         self.total_reward = 0.0
+
         self.initial_rows = 0
+        self.initial_quality = 0.0
+        self.initial_missing = 0
+        self.initial_duplicates = 0
+
         self.history = []
 
 
@@ -202,17 +206,162 @@ class DataCleaningEnv(gym.Env):
         return operation, column
 
 
-    def _get_info(self):
+    def _get_metrics(self):
 
         quality = self.evaluator.evaluate(
             self.current_dataset
         )
 
         return {
-            "step": self.current_step,
+            "quality_score": float(
+                quality["quality_score"]
+            ),
+
+            "missing_values": int(
+                self.current_dataset.isna().sum().sum()
+            ),
+
+            "duplicates": int(
+                self.current_dataset.duplicated().sum()
+            ),
+
             "rows": len(self.current_dataset),
-            "quality_score": quality["quality_score"],
-            "quality_details": quality,
+
+            "quality_details": quality
+        }
+
+
+    def _calculate_terminal_reward(self):
+
+        metrics = self._get_metrics()
+
+        quality = metrics["quality_score"]
+
+        quality_improvement = (
+            quality - self.initial_quality
+        )
+
+        missing_remaining = (
+            metrics["missing_values"]
+            / max(1, self.initial_missing)
+        )
+
+        duplicates_remaining = (
+            metrics["duplicates"]
+            / max(1, self.initial_duplicates)
+        )
+
+        missing_reduction = (
+            self.initial_missing
+            - metrics["missing_values"]
+        ) / max(1, self.initial_missing)
+
+        duplicate_reduction = (
+            self.initial_duplicates
+            - metrics["duplicates"]
+        ) / max(1, self.initial_duplicates)
+
+        # Allow removal of initially duplicated rows.
+        expected_unique_rows = max(
+            1,
+            self.initial_rows - self.initial_duplicates
+        )
+
+        excess_row_loss = max(
+            0,
+            expected_unique_rows - metrics["rows"]
+        ) / expected_unique_rows
+
+        quality_bonus = (
+            5.0 * quality_improvement
+        )
+
+        missing_bonus = (
+            0.5 * missing_reduction
+        )
+
+        duplicate_bonus = (
+            0.5 * duplicate_reduction
+        )
+
+        unresolved_quality_penalty = (
+            2.0 * (1.0 - quality)
+        )
+
+        unresolved_missing_penalty = (
+            1.0 * missing_remaining
+        )
+
+        unresolved_duplicate_penalty = (
+            1.0 * duplicates_remaining
+        )
+
+        row_loss_penalty = (
+            5.0 * excess_row_loss
+        )
+
+        terminal_reward = (
+            quality_bonus
+            + missing_bonus
+            + duplicate_bonus
+            - unresolved_quality_penalty
+            - unresolved_missing_penalty
+            - unresolved_duplicate_penalty
+            - row_loss_penalty
+        )
+
+        reward_details = {
+            "quality_bonus": quality_bonus,
+            "missing_bonus": missing_bonus,
+            "duplicate_bonus": duplicate_bonus,
+            "unresolved_quality_penalty":
+                unresolved_quality_penalty,
+            "unresolved_missing_penalty":
+                unresolved_missing_penalty,
+            "unresolved_duplicate_penalty":
+                unresolved_duplicate_penalty,
+            "row_loss_penalty": row_loss_penalty,
+            "terminal_reward": terminal_reward
+        }
+
+        return (
+            float(terminal_reward),
+            reward_details
+        )
+
+
+    def _get_info(self):
+
+        metrics = self._get_metrics()
+
+        return {
+            "step": self.current_step,
+            "rows": metrics["rows"],
+            "quality_score": metrics["quality_score"],
+            "quality_details": metrics["quality_details"],
+            "missing_values": metrics["missing_values"],
+            "duplicates": metrics["duplicates"],
+
+            "initial_quality": self.initial_quality,
+            "initial_missing": self.initial_missing,
+            "initial_duplicates": self.initial_duplicates,
+            "initial_rows": self.initial_rows,
+
+            "quality_improvement": (
+                metrics["quality_score"]
+                - self.initial_quality
+            ),
+
+            "missing_reduction": (
+                self.initial_missing
+                - metrics["missing_values"]
+            ),
+
+            "duplicate_reduction": (
+                self.initial_duplicates
+                - metrics["duplicates"]
+            ),
+
             "total_reward": self.total_reward
         }
 
@@ -236,8 +385,21 @@ class DataCleaningEnv(gym.Env):
 
         self.current_step = 0
         self.total_reward = 0.0
-        self.initial_rows = len(
-            self.current_dataset
+
+        metrics = self._get_metrics()
+
+        self.initial_rows = metrics["rows"]
+
+        self.initial_quality = (
+            metrics["quality_score"]
+        )
+
+        self.initial_missing = (
+            metrics["missing_values"]
+        )
+
+        self.initial_duplicates = (
+            metrics["duplicates"]
         )
 
         self.history = []
@@ -267,13 +429,7 @@ class DataCleaningEnv(gym.Env):
 
         if operation == CleaningAction.FINISH:
 
-            quality = self.evaluator.evaluate(
-                self.current_dataset
-            )["quality_score"]
-
-            # Penalize unresolved quality issues.
-            reward = -2.0 * (1.0 - quality)
-
+            reward = 0.0
             terminated = True
 
         elif (
@@ -281,7 +437,7 @@ class DataCleaningEnv(gym.Env):
             and operation != CleaningAction.REMOVE_DUPLICATES
         ):
 
-            reward = -0.5
+            reward = -0.25
 
             reward_details = {
                 "invalid_action": True
@@ -297,25 +453,60 @@ class DataCleaningEnv(gym.Env):
                 )
             )
 
-            reward, reward_details = (
-                self.evaluator.calculate_reward(
-                    before,
-                    self.current_dataset
+            # Reject transformations that remove
+            # the entire dataset.
+            if self.current_dataset.empty:
+
+                self.current_dataset = before
+
+                reward = -5.0
+
+                reward_details = {
+                    "destructive_action": True,
+                    "transformation_reverted": True
+                }
+
+                terminated = True
+
+            else:
+
+                reward, reward_details = (
+                    self.evaluator.calculate_reward(
+                        before,
+                        self.current_dataset
+                    )
                 )
-            )
 
-        # Prevent an empty dataset from being
-        # treated as a successful result.
-        if self.current_dataset.empty:
+                # Discourage transformations that
+                # do not modify the dataset.
+                if before.equals(self.current_dataset):
 
-            reward -= 5.0
-            terminated = True
+                    reward = min(
+                        float(reward),
+                        -0.05
+                    )
+
+                    reward_details["no_change"] = True
 
         if (
             self.current_step >= self.max_steps
             and not terminated
         ):
             truncated = True
+
+        # Apply the same terminal reward regardless
+        # of how the episode ends.
+        if terminated or truncated:
+
+            terminal_reward, terminal_details = (
+                self._calculate_terminal_reward()
+            )
+
+            reward += terminal_reward
+
+            reward_details.update(
+                terminal_details
+            )
 
         self.total_reward += reward
 
@@ -326,7 +517,9 @@ class DataCleaningEnv(gym.Env):
             "operation": operation.name,
             "column": column,
             "reward": float(reward),
-            "reward_details": reward_details
+            "reward_details": reward_details,
+            "terminated": terminated,
+            "truncated": truncated
         })
 
         self.history.append(info.copy())
@@ -348,5 +541,7 @@ class DataCleaningEnv(gym.Env):
             f"Step: {info['step']} | "
             f"Quality: {info['quality_score']:.3f} | "
             f"Rows: {info['rows']} | "
+            f"Missing: {info['missing_values']} | "
+            f"Duplicates: {info['duplicates']} | "
             f"Reward: {info['total_reward']:.3f}"
         )
