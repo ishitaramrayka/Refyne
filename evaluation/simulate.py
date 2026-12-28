@@ -1,4 +1,3 @@
-
 import argparse
 import pandas as pd
 from pathlib import Path
@@ -6,6 +5,7 @@ from pathlib import Path
 from environments.cleaning_env import DataCleaningEnv
 from agents.dqn import DQNAgent
 from agents.double_dqn import D_DQNAgent
+from agents.a2c import A2CAgent
 
 import pickle
 import numpy as np
@@ -13,7 +13,7 @@ from agents.q_learning import helper_state
 
 def main():
   parser = argparse.ArgumentParser()
-  parser.add_argument("--algo", choices=["dqn", "ddqn", "qlearning", "sarsa"], default="dqn")
+  parser.add_argument("--algo", choices=["dqn", "ddqn", "qlearning", "sarsa", "a2c"], default="dqn")
   parser.add_argument("--seed", type=int, default=42)
   args = parser.parse_args()
   df = pd.read_csv("datasets/original/customers.csv")
@@ -21,11 +21,13 @@ def main():
   n_inputs = env.observation_space.shape[0]
   n_actions = env.action_space.n
 
-  if args.algo in ["dqn", "ddqn"]:
+  if args.algo in ["dqn", "ddqn", "a2c"]:
     if args.algo == "dqn":
         agent = DQNAgent(n_inputs, n_actions)
-    else:
+    elif args.algo == "ddqn":
         agent = D_DQNAgent(n_inputs, n_actions)
+    else:
+        agent = A2CAgent(n_inputs, n_actions)
     agent.load(f"checkpoints/{args.algo}_refyne.pth")
   else:
     with open(f"checkpoints/{args.algo}_refyne.pkl", "rb") as f:
@@ -46,7 +48,7 @@ def main():
   terminated = False
   truncated = False
   while not terminated and not truncated:
-    if args.algo in ["dqn", "ddqn"]:
+    if args.algo in ["dqn", "ddqn", "a2c"]:
       action = agent.select_action(observation, greedy=True)
     else:
       state = helper_state(observation)
